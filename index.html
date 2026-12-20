@@ -8,30 +8,30 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="متجر" id="meta-apptitle">
-<meta name="theme-color" content="#D4AF37" id="meta-theme">
+<meta name="theme-color" content="#4DA3FF" id="meta-theme">
 <link rel="apple-touch-icon" id="touch-icon">
 <link rel="icon" id="fav-icon">
 <style>
-:root{--gold:#D4AF37;--gold2:#B8860B}
+:root{--gold:#4DA3FF;--gold2:#2B6FC7}
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{overflow-x:hidden;max-width:100%}
-body{font-family:'Segoe UI',Tahoma,sans-serif;background:linear-gradient(180deg,#050d05 0%,#0a120a 50%,#0d1a0d 100%);color:#fff;min-height:100vh;width:100%;overflow-x:hidden;padding-bottom:110px;-webkit-font-smoothing:antialiased}
+body{font-family:'Segoe UI',Tahoma,sans-serif;background:linear-gradient(180deg,#06122b 0%,#0a1a3a 50%,#0e2147 100%);color:#fff;min-height:100vh;width:100%;overflow-x:hidden;padding-bottom:110px;-webkit-font-smoothing:antialiased}
 button{font-family:inherit}
 .page{display:none}.page.active{display:block}
 .container{width:100%;padding:12px}
 #toast-msg{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#25D366;color:#fff;padding:12px 24px;border-radius:30px;font-size:14px;font-weight:800;z-index:99999;opacity:0;transition:opacity .4s;white-space:nowrap;box-shadow:0 4px 20px rgba(0,0,0,.3);pointer-events:none}
 /* splash */
-#splash{position:fixed;inset:0;background:linear-gradient(135deg,#050d05,#0a120a,#0d1a0d);z-index:999999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .8s}
+#splash{position:fixed;inset:0;background:linear-gradient(135deg,#06122b,#0a1a3a,#0e2147);z-index:999999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .8s}
 #splash.hide{opacity:0;pointer-events:none}
 #splash img{width:100px;height:100px;border-radius:22px;border:2px solid var(--gold);animation:pulse 1.5s ease-in-out infinite;object-fit:cover}
 #splash .sn{font-size:34px;font-weight:900;text-align:center;padding:0 20px}
 #splash .st{font-size:13px;color:var(--gold)}
 #splash .sa{font-size:12px;color:#888}
 .dots{display:flex;gap:8px;margin-top:8px}.dots i{width:8px;height:8px;background:var(--gold);border-radius:50%;animation:dot 1.2s ease-in-out infinite}.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
-@keyframes pulse{0%,100%{box-shadow:0 0 20px rgba(212,175,55,.3)}50%{box-shadow:0 0 60px rgba(212,175,55,.7)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 20px rgba(77,163,255,.3)}50%{box-shadow:0 0 60px rgba(77,163,255,.7)}}
 @keyframes dot{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
 @keyframes marquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
-@keyframes glow{0%,100%{text-shadow:0 0 8px rgba(255,255,255,.2)}50%{text-shadow:0 0 20px rgba(255,255,255,.6),0 0 40px rgba(212,175,55,.2)}}
+@keyframes glow{0%,100%{text-shadow:0 0 8px rgba(255,255,255,.2)}50%{text-shadow:0 0 20px rgba(255,255,255,.6),0 0 40px rgba(77,163,255,.2)}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 @keyframes slideDown{from{opacity:0;transform:translateX(-50%) translateY(-20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
 /* alert + rings */
@@ -47,7 +47,7 @@ button{font-family:inherit}
 @keyframes ringx{0%{width:20px;height:20px;opacity:1}100%{width:70px;height:70px;opacity:0}}
 @keyframes ringa{0%{opacity:0;transform:scale(.5)}30%{opacity:1;transform:scale(1.5)}65%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.7) translateY(-15px)}}
 /* header */
-.header{background:linear-gradient(135deg,#060e06,#0d160d);border-bottom:2px solid var(--gold);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(212,175,55,.15)}
+.header{background:linear-gradient(135deg,#081634,#0c1d40);border-bottom:2px solid var(--gold);padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top, 0px));display:flex;align-items:center;justify-content:space-between;gap:8px;position:sticky;top:0;z-index:100;box-shadow:0 4px 20px rgba(77,163,255,.15)}
 .logo-img{width:58px;height:58px;object-fit:cover;border-radius:14px;flex-shrink:0;animation:float 3s ease-in-out infinite}
 .hd-center{display:flex;flex-direction:column;align-items:center;flex:1;gap:3px;min-width:0;text-align:center}
 .hd-name{font-weight:900;line-height:1.15;animation:glow 3s ease-in-out infinite;max-width:100%;overflow-wrap:anywhere}
@@ -57,56 +57,56 @@ button{font-family:inherit}
 .hd-phones{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 10px;margin-top:2px}
 .hd-phones a{display:flex;align-items:center;gap:3px;text-decoration:none;color:#fff;font-size:10px;font-weight:600;white-space:nowrap}
 /* price box */
-.price-box{background:linear-gradient(135deg,#111a11,#161e16);border:2px solid var(--gold);border-radius:18px;padding:12px 16px;margin-bottom:14px;box-shadow:0 8px 32px rgba(212,175,55,.12);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price-box{background:linear-gradient(135deg,#0f2347,#142a55);border:2px solid var(--gold);border-radius:18px;padding:12px 16px;margin-bottom:14px;box-shadow:0 8px 32px rgba(77,163,255,.12);display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pb-label{font-size:11px;color:var(--gold2);margin-bottom:4px}
-.price{font-size:36px;color:var(--gold);font-weight:800;text-shadow:0 0 30px rgba(212,175,55,.4);line-height:1;direction:ltr;text-align:right}
+.price{font-size:36px;color:var(--gold);font-weight:800;text-shadow:0 0 30px rgba(77,163,255,.4);line-height:1;direction:ltr;text-align:right}
 .pb-side{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:100px}
 .price-change{font-size:12px;color:#4CAF50;font-weight:600}
 .small{font-size:10px;color:#777}
 .marquee-wrap{overflow:hidden;margin-bottom:14px;background:rgba(0,100,255,.05);border:1px solid rgba(0,150,255,.2);border-radius:12px;padding:8px 0}
 #marquee-text{white-space:nowrap;display:inline-block;animation:marquee 14s linear infinite;color:#60a5fa;font-size:13px;font-weight:600}
 /* tabs */
-.tabs{display:flex;gap:6px;margin-bottom:16px;padding:5px;background:#0a130a;border-radius:16px;border:1px solid #1e1e1e}
+.tabs{display:flex;gap:6px;margin-bottom:16px;padding:5px;background:#0a1a3a;border-radius:16px;border:1px solid #12244a}
 .tab-btn{background:transparent;border:2px solid transparent;padding:10px 6px;border-radius:12px;cursor:pointer;font-size:12px;font-weight:700;flex:1;text-align:center;transition:all .25s}
-.section-card{background:linear-gradient(135deg,#111a11,#161e16);border:1px solid #2a2a2a;border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 4px 20px rgba(0,0,0,.3)}
-.section-card h3{font-size:14px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #2a2a2a}
-.result-row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #1e1e1e;position:relative}
+.section-card{background:linear-gradient(135deg,#0f2347,#142a55);border:1px solid #243a66;border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.section-card h3{font-size:14px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #243a66}
+.result-row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #12244a;position:relative}
 .result-row:last-child{border-bottom:none}
 .result-label{font-size:13px;color:#888}
 .result-value{font-size:20px;font-weight:800;direction:ltr}
 .result-unit{font-size:11px;color:#555;margin-right:4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.info-box{background:linear-gradient(135deg,#111a11,#161e16);border:1px solid #1e2e1e;border-radius:14px;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:90px}
-.share-card{background:linear-gradient(135deg,#1a1400,#2a2000);border:2px solid var(--gold);border-radius:18px;padding:16px;margin-bottom:16px}
+.info-box{background:linear-gradient(135deg,#0f2347,#142a55);border:1px solid #1e2e1e;border-radius:14px;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:90px}
+.share-card{background:linear-gradient(135deg,#0f2347,#142a55);border:2px solid var(--gold);border-radius:18px;padding:16px;margin-bottom:16px}
 .btn-gold{padding:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#000;border:none;border-radius:12px;font-size:13px;font-weight:800;cursor:pointer}
-.btn-outline{padding:12px;background:#111;color:var(--gold);border:2px solid var(--gold);border-radius:12px;font-size:12px;font-weight:800;cursor:pointer;line-height:1.4}
-.stats-bar{background:linear-gradient(135deg,#070f07,#0e160e);border-top:1px solid rgba(212,175,55,.2);padding:6px 16px;display:flex;justify-content:space-around;align-items:center;gap:6px}
-.stats-bar .sep{width:1px;height:20px;background:rgba(212,175,55,.2)}
+.btn-outline{padding:12px;background:#0b1830;color:var(--gold);border:2px solid var(--gold);border-radius:12px;font-size:12px;font-weight:800;cursor:pointer;line-height:1.4}
+.stats-bar{background:linear-gradient(135deg,#081634,#0c1d40);border-top:1px solid rgba(77,163,255,.2);padding:6px 16px;display:flex;justify-content:space-around;align-items:center;gap:6px}
+.stats-bar .sep{width:1px;height:20px;background:rgba(77,163,255,.2)}
 .stats-bar b{font-size:13px;font-weight:800}
-.maplink{display:flex;align-items:center;gap:4px;text-decoration:none;background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.3);border-radius:20px;padding:3px 10px;font-size:9px;color:var(--gold);font-weight:700;white-space:nowrap}
+.maplink{display:flex;align-items:center;gap:4px;text-decoration:none;background:rgba(77,163,255,.08);border:1px solid rgba(77,163,255,.3);border-radius:20px;padding:3px 10px;font-size:9px;color:var(--gold);font-weight:700;white-space:nowrap}
 /* nav */
-.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(180deg,#0a130a,#060e06);border-top:2px solid var(--gold);display:flex;gap:5px;padding:6px;z-index:200;box-shadow:0 -4px 20px rgba(212,175,55,.1)}
-.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;background:#0d160d;border:1.5px solid var(--c,#444);border-radius:12px;padding:6px 3px;transition:all .3s}
-.nav-item.active{background:color-mix(in srgb,var(--c) 22%,#0a130a);box-shadow:0 5px 18px color-mix(in srgb,var(--c) 50%,transparent);transform:translateY(-3px)}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(180deg,#0a1a3a,#081634);border-top:2px solid var(--gold);display:flex;gap:5px;padding:6px;z-index:200;box-shadow:0 -4px 20px rgba(77,163,255,.1)}
+.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;background:#0c1d40;border:1.5px solid var(--c,#444);border-radius:12px;padding:6px 3px;transition:all .3s}
+.nav-item.active{background:color-mix(in srgb,var(--c) 22%,#0a1a3a);box-shadow:0 5px 18px color-mix(in srgb,var(--c) 50%,transparent);transform:translateY(-3px)}
 .nav-item .ni{font-size:17px}.nav-item .nl{font-size:8px;font-weight:700;color:var(--c);text-align:center;line-height:1.3}
 .nav-item.plain{background:none;border-color:transparent;flex:.7}.nav-item.plain .nl{color:#888}
 /* accordion + contacts */
-.acc{background:linear-gradient(135deg,#1a1000,#2a1a00);border:2px solid var(--gold);border-radius:16px;padding:14px 16px;margin-bottom:14px}
+.acc{background:linear-gradient(135deg,#0f2347,#142a55);border:2px solid var(--gold);border-radius:16px;padding:14px 16px;margin-bottom:14px}
 .acc-head{cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(--gold);font-size:14px;font-weight:800}
 .acc-body{display:none;margin-top:8px}
-.contact-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #1e1e1e;text-decoration:none;color:#fff}
+.contact-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #12244a;text-decoration:none;color:#fff}
 .contact-row:last-child{border-bottom:none}
 .contact-icon{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
 .contact-info{flex:1;min-width:0}.contact-name{font-size:14px;font-weight:700}.contact-sub{font-size:12px;color:#777;margin-top:2px;overflow-wrap:anywhere}
 .contact-arrow{color:var(--gold);opacity:.7}
-.stabs{display:flex;gap:6px;margin-bottom:16px;background:#0a0a0a;border-radius:16px;padding:5px;border:1px solid #2a2000}
+.stabs{display:flex;gap:6px;margin-bottom:16px;background:#08142b;border-radius:16px;padding:5px;border:1px solid #142a55}
 .stabs button{flex:1;padding:11px 6px;border-radius:12px;border:none;cursor:pointer;font-size:12px;font-weight:700;transition:all .25s}
 .page-title{text-align:center;margin-bottom:12px;color:var(--gold);font-size:16px;font-weight:800}
-.back-btn{background:linear-gradient(135deg,#1a1a1a,#111);border:2px solid var(--gold);color:var(--gold);padding:14px 40px;border-radius:25px;cursor:pointer;font-size:15px;font-weight:700}
+.back-btn{background:linear-gradient(135deg,#10203f,#0b1830);border:2px solid var(--gold);color:var(--gold);padding:14px 40px;border-radius:25px;cursor:pointer;font-size:15px;font-weight:700}
 .grid-items{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .empty{text-align:center;padding:40px;color:#555;grid-column:1/-1}
-.card-item{cursor:pointer;background:#1a1a1a;border-radius:14px;overflow:hidden;border:1px solid var(--cc);position:relative}
-.card-item img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#222}
+.card-item{cursor:pointer;background:#10203f;border-radius:14px;overflow:hidden;border:1px solid var(--cc);position:relative}
+.card-item img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#1a2d52}
 .card-item .badge{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.8);border:1px solid var(--cc);border-radius:20px;padding:3px 8px;font-size:11px;color:var(--cc)}
 .card-item .cap{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.9));padding:10px 8px 8px}
 .card-item .cap .d{font-size:11px;color:#fff;line-height:1.3}.card-item .cap .p{font-size:12px;color:var(--cc);font-weight:bold;margin-top:3px}
@@ -114,31 +114,31 @@ button{font-family:inherit}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:500;overflow-y:auto}
 .modal>div{padding:12px}
 .m-back{background:none;border:1px solid var(--cc,var(--gold));color:var(--cc,var(--gold));padding:8px 16px;border-radius:20px;cursor:pointer;margin-bottom:15px}
-.m-box{background:#1a1a1a;border-radius:14px;padding:16px;margin-bottom:12px;border:1px solid var(--cc)}
-.prow{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #222;font-size:13px}
+.m-box{background:#10203f;border-radius:14px;padding:16px;margin-bottom:12px;border:1px solid var(--cc)}
+.prow{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid #1a2d52;font-size:13px}
 .prow span:first-child{color:#888;font-size:12px}.prow .neg{color:#ff6b6b}
 .prow.final{border-top:1px solid #444;margin-top:4px;padding:10px 0}.prow.final span:first-child{color:var(--cc);font-size:14px;font-weight:bold}.prow.final span:last-child{color:#4CAF50;font-size:18px;font-weight:bold}
 .wa-btn{background:#25D366;color:#fff;padding:14px;border-radius:14px;text-align:center;text-decoration:none;font-size:14px;font-weight:800;display:block}
 /* about */
-.about-card{background:linear-gradient(135deg,#111a11,#161e16);border:1px solid rgba(212,175,55,.2);border-radius:16px;padding:16px;margin-bottom:14px}
+.about-card{background:linear-gradient(135deg,#0f2347,#142a55);border:1px solid rgba(77,163,255,.2);border-radius:16px;padding:16px;margin-bottom:14px}
 .about-card h4{font-size:14px;color:var(--gold);margin-bottom:12px}
 .about-it{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start}.about-it .e{font-size:20px}.about-it b{display:block;font-size:13px;margin-bottom:3px}.about-it span{font-size:11px;color:#888;line-height:1.6}
 /* settings */
 .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:300}.overlay.active{display:block}
 .settings-panel{position:fixed;top:max(100px,calc(env(safe-area-inset-top, 0px) + 50px));left:0;right:0;bottom:0;background:#0b140b;z-index:400;overflow-y:auto;transform:translateX(100%);transition:transform .3s}
 .settings-panel.active{transform:translateX(0)}
-.settings-header{background:linear-gradient(135deg,#070f07,#0e160e);border-bottom:2px solid var(--gold);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.settings-header{background:linear-gradient(135deg,#081634,#0c1d40);border-bottom:2px solid var(--gold);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
 .settings-header h2{color:var(--gold);font-size:18px}
-.close-btn{background:rgba(212,175,55,.1);border:1px solid var(--gold);color:var(--gold);font-size:20px;cursor:pointer;width:36px;height:36px;border-radius:50%}
-.mini-btn{background:#222;border:1px solid #444;color:#aaa;padding:8px 12px;border-radius:18px;cursor:pointer;font-size:12px}
+.close-btn{background:rgba(77,163,255,.1);border:1px solid var(--gold);color:var(--gold);font-size:20px;cursor:pointer;width:36px;height:36px;border-radius:50%}
+.mini-btn{background:#1a2d52;border:1px solid #444;color:#aaa;padding:8px 12px;border-radius:18px;cursor:pointer;font-size:12px}
 .settings-body{padding:16px}
-.settings-section{background:linear-gradient(135deg,#111a11,#161e16);border:1px solid #2a2a2a;border-radius:16px;padding:16px;margin-bottom:14px}
+.settings-section{background:linear-gradient(135deg,#0f2347,#142a55);border:1px solid #243a66;border-radius:16px;padding:16px;margin-bottom:14px}
 .settings-section h3{font-size:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
 .arrow{font-size:20px;transition:transform .3s}
 .sec-body{display:none;margin-top:16px}
 .input-group{margin-bottom:14px}
 .input-group label{display:block;font-size:12px;color:#888;margin-bottom:6px}
-.input-group input,.input-group textarea,.input-group select{width:100%;padding:11px;background:#0a130a;border:2px solid #2a2a2a;border-radius:12px;color:#fff;font-size:14px;text-align:center;font-family:inherit}
+.input-group input,.input-group textarea,.input-group select{width:100%;padding:11px;background:#0a1a3a;border:2px solid #243a66;border-radius:12px;color:#fff;font-size:14px;text-align:center;font-family:inherit}
 .input-group textarea{text-align:right;resize:none}
 .input-group input[type=file]{text-align:right;font-size:13px}
 .input-group input[type=color]{height:44px;padding:3px}
@@ -148,21 +148,21 @@ button{font-family:inherit}
 .input-row{display:flex;gap:8px;align-items:center}
 .sign-btn{width:42px;height:42px;border-radius:10px;cursor:pointer;font-size:20px;flex-shrink:0;background:#0d2e0d;border:2px solid #4CAF50;color:#4CAF50}
 .sign-btn.minus{background:#2e0d0d;border-color:#ff6b6b;color:#ff6b6b}
-.sub-box{background:#111;border-radius:12px;padding:12px;margin-bottom:12px;border:1px solid #2a2a2a}
+.sub-box{background:#0b1830;border-radius:12px;padding:12px;margin-bottom:12px;border:1px solid #243a66}
 .sub-box .t{font-size:13px;font-weight:700;margin-bottom:10px}
-.save-btn{width:100%;padding:14px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0a0a0a;border:none;border-radius:14px;font-size:15px;font-weight:800;cursor:pointer;margin-top:8px}
-.save-btn.alt{background:#333;color:#ddd}
+.save-btn{width:100%;padding:14px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#08142b;border:none;border-radius:14px;font-size:15px;font-weight:800;cursor:pointer;margin-top:8px}
+.save-btn.alt{background:#2b4170;color:#ddd}
 .img-prev{margin-top:8px;border-radius:10px;overflow:hidden;display:none}.img-prev img{width:100%;max-height:200px;object-fit:cover;border-radius:10px}
-.preview{background:#0a0a0a;border-radius:10px;padding:12px;margin-bottom:12px;border:1px solid #333;--cc:var(--gold)}
-.bar{background:#222;border-radius:20px;height:10px;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.preview{background:#08142b;border-radius:10px;padding:12px;margin-bottom:12px;border:1px solid #2b4170;--cc:var(--gold)}
+.bar{background:#1a2d52;border-radius:20px;height:10px;overflow:hidden;margin:12px 0 6px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
 .ptxt{text-align:center;font-size:13px;color:var(--gold)}
 .msg{text-align:center;font-size:13px;margin-top:8px;color:#ff6b6b}
-.shop-id{background:#0a0a0a;border:1px dashed #444;border-radius:10px;padding:10px;font-size:11px;color:#999;margin-bottom:14px;line-height:1.8;direction:ltr;text-align:left;word-break:break-all}
-.logo-row{display:flex;align-items:center;gap:12px}.logo-row img{width:64px;height:64px;border-radius:14px;object-fit:cover;border:1px solid #333}
+.shop-id{background:#08142b;border:1px dashed #444;border-radius:10px;padding:10px;font-size:11px;color:#999;margin-bottom:14px;line-height:1.8;direction:ltr;text-align:left;word-break:break-all}
+.logo-row{display:flex;align-items:center;gap:12px}.logo-row img{width:64px;height:64px;border-radius:14px;object-fit:cover;border:1px solid #2b4170}
 /* auth + review */
 .center-modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9999;align-items:center;justify-content:center;padding:20px}
-.box{background:#1a1a1a;border:2px solid var(--gold);border-radius:20px;padding:24px;width:100%;max-width:380px;text-align:center}
-.box input,.box textarea{width:100%;padding:11px 14px;border-radius:10px;border:2px solid #2a2a2a;background:#111;color:#fff;font-size:14px;margin-bottom:10px;text-align:right;font-family:inherit}
+.box{background:#10203f;border:2px solid var(--gold);border-radius:20px;padding:24px;width:100%;max-width:380px;text-align:center}
+.box input,.box textarea{width:100%;padding:11px 14px;border-radius:10px;border:2px solid #243a66;background:#0b1830;color:#fff;font-size:14px;margin-bottom:10px;text-align:right;font-family:inherit}
 </style>
 </head>
 <body>
@@ -181,7 +181,7 @@ button{font-family:inherit}
         <div id="yesterdayChange" class="small"></div>
         <div class="small" id="updateTime">آخر تحديث: الآن</div>
         <div style="display:flex;align-items:center;gap:5px">
-          <svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#2a2a2a" stroke-width="3"/><circle id="countdown-circle" cx="18" cy="18" r="15" fill="none" stroke="#D4AF37" stroke-width="3" stroke-dasharray="94.2" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 18 18)" style="transition:stroke-dashoffset 1s linear"/><text x="18" y="23" text-anchor="middle" fill="#D4AF37" font-size="11" font-weight="bold" id="countdown-text">10</text></svg>
+          <svg width="28" height="28" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="#243a66" stroke-width="3"/><circle id="countdown-circle" cx="18" cy="18" r="15" fill="none" stroke="#4DA3FF" stroke-width="3" stroke-dasharray="94.2" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 18 18)" style="transition:stroke-dashoffset 1s linear"/><text x="18" y="23" text-anchor="middle" fill="#4DA3FF" font-size="11" font-weight="bold" id="countdown-text">10</text></svg>
           <span class="small">ثانية للتحديث</span>
         </div>
       </div>
@@ -235,7 +235,7 @@ button{font-family:inherit}
     <input id="auth-password" type="password" placeholder="كلمة المرور" style="direction:rtl;margin-bottom:6px">
     <div id="auth-error" style="color:#ff6b6b;font-size:11px;min-height:18px;margin-bottom:10px"></div>
     <button id="auth-login-btn" class="save-btn" style="margin-top:0" onclick="doLogin()">دخول</button>
-    <button class="save-btn alt" style="background:transparent;border:1px solid #333;color:#666" onclick="closeAuthModal()">إلغاء</button>
+    <button class="save-btn alt" style="background:transparent;border:1px solid #2b4170;color:#666" onclick="closeAuthModal()">إلغاء</button>
   </div>
 </div>
 
@@ -287,14 +287,14 @@ const DEFAULT_INFO = {
   name: 'اسم المحل', tagline: 'لتجارة المصوغات الذهبية', address: '',
   p1Name: '', p1Num: '', p2Name: '', p2Num: '', cc: '964', currency: 'دينار',
   instagram: '', tiktok: '', facebook: '', website: '', email: '', lat: '', lng: '',
-  marquee: '❤️ الأسعار حقيقية خاصة بنا', color: '#D4AF37',
+  marquee: '❤️ الأسعار حقيقية خاصة بنا', color: '#4DA3FF',
   openTime: '09:30', closeTime: '21:00', dayOff: '5',
   logo: ''
 };
 const DEFAULT_PRICE = {
   paperRate: 1550, sellFactor: 0.88, buyFactor: 0.875,
-  sellAdj: 0, sellSign: '+', buy1Adj: 0, buy1Sign: '+', buy2Extra: 25000, buy2Sign: '-',
-  sellLabel: 'بيع المصوغات', buy1Label: 'شراء الخليجي', buy2Label: 'شراء العراقي'
+  sellAdj: 0, sellSign: '+', buy1Adj: 0, buy1Sign: '+', buy2Extra: 25000, buy2Sign: '-', buy3Extra: 25000, buy3Sign: '-',
+  sellLabel: 'بيع المصوغات', buy1Label: 'شراء الخليجي', buy2Label: 'شراء العراقي', buy3Label: 'شراء كسر عيار١٨'
 };
 let INFO = Object.assign({}, DEFAULT_INFO, lsGet('info', {}));
 let PRICE = Object.assign({}, DEFAULT_PRICE, lsGet('price', {}));
@@ -303,7 +303,7 @@ const DAYS = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربع�
 
 /* ---------- أدوات ---------- */
 function shade(hex, amt) {
-  let h = (hex || '#D4AF37').replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join('');
+  let h = (hex || '#4DA3FF').replace('#', ''); if (h.length === 3) h = h.split('').map(c => c + c).join('');
   const n = parseInt(h, 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
   const f = v => Math.max(0, Math.min(255, Math.round(amt < 0 ? v + v * amt : v + (255 - v) * amt)));
   return '#' + [f(r), f(g), f(b)].map(v => v.toString(16).padStart(2, '0')).join('');
@@ -312,9 +312,9 @@ const _logoCache = {};
 function defaultLogo() {
   const key = INFO.name + INFO.color; if (_logoCache[key]) return _logoCache[key];
   const c = document.createElement('canvas'); c.width = c.height = 180; const x = c.getContext('2d');
-  const g = x.createLinearGradient(0, 0, 180, 180); g.addColorStop(0, INFO.color || '#D4AF37'); g.addColorStop(1, shade(INFO.color, -0.4));
+  const g = x.createLinearGradient(0, 0, 180, 180); g.addColorStop(0, INFO.color || '#4DA3FF'); g.addColorStop(1, shade(INFO.color, -0.4));
   x.fillStyle = g; x.beginPath(); x.arc(90, 90, 90, 0, Math.PI * 2); x.fill();
-  x.fillStyle = '#111'; x.font = 'bold 100px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillStyle = '#0b1830'; x.font = 'bold 100px sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
   x.fillText((INFO.name || '?').trim().charAt(0), 90, 98);
   return (_logoCache[key] = c.toDataURL('image/png'));
 }
@@ -349,9 +349,9 @@ function compressImage(file, limit, q, mime) {
    ===================================================================== */
 function applyInfo() {
   const i = INFO;
-  document.documentElement.style.setProperty('--gold', i.color || '#D4AF37');
+  document.documentElement.style.setProperty('--gold', i.color || '#4DA3FF');
   document.documentElement.style.setProperty('--gold2', shade(i.color, -0.3));
-  $('meta-theme').content = i.color || '#D4AF37';
+  $('meta-theme').content = i.color || '#4DA3FF';
   $('meta-apptitle').content = i.name;
   document.title = i.name;
   const logo = logoSrc();
@@ -392,9 +392,9 @@ function openMap() {
 }
 function renderAbout() {
   const it = (e, t, d) => `<div class="about-it"><div class="e">${e}</div><div><b>${t}</b><span>${d}</span></div></div>`;
-  let h = `<div style="text-align:center;padding:14px 0 18px;border-bottom:1px solid rgba(212,175,55,.3);margin-bottom:16px"><div style="font-size:28px">📖</div><div style="font-size:20px;font-weight:900;color:var(--gold)">شرح التطبيق</div><div style="font-size:11px;color:#888;margin-top:4px">${esc(INFO.name)} ${esc(INFO.tagline)}</div></div>`;
+  let h = `<div style="text-align:center;padding:14px 0 18px;border-bottom:1px solid rgba(77,163,255,.3);margin-bottom:16px"><div style="font-size:28px">📖</div><div style="font-size:20px;font-weight:900;color:var(--gold)">شرح التطبيق</div><div style="font-size:11px;color:#888;margin-top:4px">${esc(INFO.name)} ${esc(INFO.tagline)}</div></div>`;
   h += contactHTML();
-  h += `<div class="about-card"><h4>🏠 الصفحة الرئيسية</h4>${it('💰', 'سعر الذهب العالمي', 'يعرض سعر الأونصة مباشرة ويتحدث كل 10 ثواني تلقائياً.')}${it('📈', 'أسعار البيع والشراء', `ثلاثة أزرار: ${esc(PRICE.sellLabel)} | ${esc(PRICE.buy1Label)} | ${esc(PRICE.buy2Label)} — سعر الغرام والمثقال المحسوب خصيصاً لدى ${esc(INFO.name)}.`)}${it('🔴', 'حالة السوق', 'يوضح هل المحل مفتوح أو مغلق حسب أوقات الدوام.')}${it('👥', 'زوار الآن', 'عدد الأشخاص المتواجدين على التطبيق حالياً.')}</div>`;
+  h += `<div class="about-card"><h4>🏠 الصفحة الرئيسية</h4>${it('💰', 'سعر الذهب العالمي', 'يعرض سعر الأونصة مباشرة ويتحدث كل 10 ثواني تلقائياً.')}${it('📈', 'أسعار البيع والشراء', `أربعة أزرار: ${esc(PRICE.sellLabel)} | ${esc(PRICE.buy1Label)} | ${esc(PRICE.buy2Label)} | ${esc(PRICE.buy3Label)} — سعر الغرام والمثقال المحسوب خصيصاً لدى ${esc(INFO.name)}.`)}${it('🔴', 'حالة السوق', 'يوضح هل المحل مفتوح أو مغلق حسب أوقات الدوام.')}${it('👥', 'زوار الآن', 'عدد الأشخاص المتواجدين على التطبيق حالياً.')}</div>`;
   h += `<div class="about-card"><h4>📲 المشاركة والتواصل</h4>${it('🔗', 'مشاركة التطبيق', 'زر المشاركة ونسخ الرابط لإرسال التطبيق لأصدقائك.')}${it('📞', 'التواصل', 'أرقام المحل في أعلى الصفحة قابلة للضغط للاتصال المباشر.')}</div>`;
   h += `<div style="text-align:center"><button class="back-btn" onclick="showPage('prices')">🏠 رجوع للصفحة الرئيسية</button></div>`;
   $('about-body').innerHTML = h;
@@ -403,7 +403,7 @@ function renderAbout() {
 /* =====================================================================
    الأسعار
    ===================================================================== */
-const TABS = [{ k: 'sell', color: 'var(--gold)', lab: 'sellLabel' }, { k: 'buy1', color: '#60a5fa', lab: 'buy1Label' }, { k: 'buy2', color: '#4CAF50', lab: 'buy2Label' }];
+const TABS = [{ k: 'sell', color: 'var(--gold)', lab: 'sellLabel' }, { k: 'buy1', color: '#60a5fa', lab: 'buy1Label' }, { k: 'buy2', color: '#4CAF50', lab: 'buy2Label' }, { k: 'buy3', color: '#F5A524', lab: 'buy3Label' }];
 let curTab = 'sell';
 function renderPriceTabs() {
   $('price-tabs').innerHTML = TABS.map(t => `<button class="tab-btn" id="ptab-${t.k}" onclick="showTab('${t.k}')">${esc(PRICE[t.lab])}</button>`).join('');
@@ -418,7 +418,7 @@ function showTab(k) {
   TABS.forEach(t => {
     const on = t.k === k, card = $('tab-' + t.k), btn = $('ptab-' + t.k); if (!card) return;
     card.style.display = on ? 'block' : 'none';
-    btn.style.background = on ? t.color : 'transparent'; btn.style.color = on ? '#111' : t.color; btn.style.boxShadow = on ? '0 4px 15px rgba(0,0,0,.4)' : 'none';
+    btn.style.background = on ? t.color : 'transparent'; btn.style.color = on ? '#0b1830' : t.color; btn.style.boxShadow = on ? '0 4px 15px rgba(0,0,0,.4)' : 'none';
     if (on) {
       card.style.border = `2px solid ${t.color}`; card.querySelector('h3').style.color = t.color;
       card.querySelectorAll('.result-value').forEach(e => e.style.color = t.color);
@@ -431,8 +431,9 @@ function calculatePrices(oz) {
   const sellGram = ((oz + (+P.sellAdj || 0) * sg(P.sellSign)) / 31.1) * P.sellFactor * P.paperRate;
   const buy1Gram = ((oz / 31.1) + (+P.buy1Adj || 0) * sg(P.buy1Sign)) * P.buyFactor * P.paperRate;
   const buy2Gram = buy1Gram + (+P.buy2Extra || 0) * sg(P.buy2Sign);
+  const buy3Gram = buy1Gram + (+P.buy3Extra || 0) * sg(P.buy3Sign);
   const set = (k, g) => { const a = $(k + '-gram'), b = $(k + '-mithqal'); if (a) a.textContent = fmt(g); if (b) b.textContent = fmt(g * 5); };
-  set('sell', sellGram); set('buy1', buy1Gram); set('buy2', buy2Gram);
+  set('sell', sellGram); set('buy1', buy1Gram); set('buy2', buy2Gram); set('buy3', buy3Gram);
   lsSet('sellGram', sellGram);
 }
 function fetchT(u) { return Promise.race([fetch(u), new Promise((_, r) => setTimeout(() => r(new Error('timeout')), 3000))]); }
@@ -467,7 +468,7 @@ async function fetchGoldPrice() {
     if (y > 0) { const yp = (g - y) / y * 100, yu = yp >= 0; $('yesterdayChange').innerHTML = `${yu ? '📈' : '📉'} منذ الأمس: <span style="color:${yu ? '#4CAF50' : '#ff6b6b'};font-weight:700">${yu ? '+' : ''}${yp.toFixed(2)}%</span>`; }
     lsSet('lastGold', g);
     showPriceAlert(g); calculatePrices(g);
-    if (change !== 0) ['sell', 'buy1', 'buy2'].forEach(k => ['gram', 'mithqal'].forEach(m => setTimeout(() => showRing(`${k}-${m}`, up), 200)));
+    if (change !== 0) ['sell', 'buy1', 'buy2', 'buy3'].forEach(k => ['gram', 'mithqal'].forEach(m => setTimeout(() => showRing(`${k}-${m}`, up), 200)));
     if (!window._welcomed) { window._welcomed = true; showWelcomeBack(g); }
   } else {
     const c = lsGet('lastGold', 0);
@@ -509,7 +510,7 @@ function showWelcomeBack(cur0) {
   const d = cur0 - last, up = d > 0, col = up ? '#4CAF50' : '#ff6b6b', w = up ? 'ارتفع' : 'انخفض', f = n => Math.abs(Math.round(n)).toLocaleString('ar-IQ');
   const t = document.createElement('div');
   t.innerHTML = `<div style="font-size:16px;font-weight:800;color:var(--gold);margin-bottom:10px;text-align:center">أهلاً بعودتك 👋</div><div style="font-size:13px;color:#ccc;line-height:2"><div>${up ? '📈' : '📉'} الأونصة <span style="color:${col};font-weight:700">${w} ${Math.abs(d / last * 100).toFixed(2)}%</span></div><div>🥇 ${esc(P.sellLabel)} — المثقال <span style="color:${col};font-weight:700">${w} ${f((sellG(cur0) - sellG(last)) * 5)} ${esc(cur())}</span></div><div>🛒 ${esc(P.buy1Label)} — المثقال <span style="color:${col};font-weight:700">${w} ${f((buyG(cur0) - buyG(last)) * 5)} ${esc(cur())}</span></div></div>`;
-  t.style.cssText = 'position:fixed;top:90px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#111,#1a1a1a);color:#fff;padding:18px 20px;border-radius:18px;z-index:9999;box-shadow:0 8px 40px rgba(0,0,0,.6);border:2px solid var(--gold);width:88%;max-width:380px;animation:slideDown .4s ease';
+  t.style.cssText = 'position:fixed;top:90px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#0b1830,#10203f);color:#fff;padding:18px 20px;border-radius:18px;z-index:9999;box-shadow:0 8px 40px rgba(0,0,0,.6);border:2px solid var(--gold);width:88%;max-width:380px;animation:slideDown .4s ease';
   document.body.appendChild(t); setTimeout(() => { t.style.transition = 'opacity .6s'; t.style.opacity = '0'; setTimeout(() => t.remove(), 600); }, 5000);
 }
 function updateDateTime() {
@@ -575,8 +576,8 @@ const INFO_FIELDS = [
   ['marquee', 'النص المتحرك (اتركه فارغاً لإخفائه)', 'text', ''], ['color', 'لون الهوية', 'color', ''],
   ['openTime', 'وقت فتح المحل', 'time', ''], ['closeTime', 'وقت إغلاق المحل', 'time', ''], ['dayOff', 'يوم العطلة', 'select', '']
 ];
-const PRICE_TEXT = [['sellLabel', 'اسم زر البيع', 'text'], ['buy1Label', 'اسم زر الشراء الأول', 'text'], ['buy2Label', 'اسم زر الشراء الثاني', 'text'], ['paperRate', 'سعر الورقة (بالعملة المحلية مقابل 1$)', 'number'], ['sellFactor', 'معامل البيع (مثال 0.88)', 'number'], ['buyFactor', 'معامل الشراء (مثال 0.875)', 'number']];
-const PRICE_ADJ = [['sellAdj', 'sellSign', '🥇 بيع المصوغات', 'var(--gold)', 'تعديل على سعر الأونصة بالدولار (+ أو -)'], ['buy1Adj', 'buy1Sign', '🛒 الشراء الأول', '#60a5fa', 'تعديل على سعر الغرام بالدولار (+ أو -)'], ['buy2Extra', 'buy2Sign', '🛒 الشراء الثاني', '#4CAF50', 'الفرق عن سعر الشراء الأول بالعملة المحلية (+ أو -)']];
+const PRICE_TEXT = [['sellLabel', 'اسم زر البيع', 'text'], ['buy1Label', 'اسم زر الشراء الأول', 'text'], ['buy2Label', 'اسم زر الشراء الثاني', 'text'], ['buy3Label', 'اسم زر الشراء الثالث (كسر عيار١٨)', 'text'], ['paperRate', 'سعر الورقة (بالعملة المحلية مقابل 1$)', 'number'], ['sellFactor', 'معامل البيع (مثال 0.88)', 'number'], ['buyFactor', 'معامل الشراء (مثال 0.875)', 'number']];
+const PRICE_ADJ = [['sellAdj', 'sellSign', '🥇 بيع المصوغات', 'var(--gold)', 'تعديل على سعر الأونصة بالدولار (+ أو -)'], ['buy1Adj', 'buy1Sign', '🛒 الشراء الأول', '#60a5fa', 'تعديل على سعر الغرام بالدولار (+ أو -)'], ['buy2Extra', 'buy2Sign', '🛒 الشراء الثاني', '#4CAF50', 'الفرق عن سعر الشراء الأول بالعملة المحلية (+ أو -)'], ['buy3Extra', 'buy3Sign', '🛒 الشراء الثالث (كسر عيار١٨)', '#F5A524', 'الفرق عن سعر الشراء الأول بالعملة المحلية (+ أو -)']];
 let _pendingLogo;
 const secHTML = (id, title, color, inner) => `<div class="settings-section" style="border-color:${color}"><h3 style="color:${color}" onclick="toggleSec('${id}')"><span>${title}</span><span class="arrow" id="${id}-arrow" style="color:${color}">▼</span></h3><div class="sec-body" id="${id}">${inner}</div></div>`;
 function toggleSec(id) { const b = $(id), open = b.style.display === 'block'; b.style.display = open ? 'none' : 'block'; $(id + '-arrow').style.transform = open ? '' : 'rotate(180deg)'; }
