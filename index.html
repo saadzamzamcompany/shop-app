@@ -488,7 +488,7 @@ async function _fetchGoldPriceInner() {
   }
   startCountdown();
 }
-let _cd = null, _cdTick = null; const FETCH_MS = 10000;
+let _cd = null, _cdTick = null; const FETCH_MS = 3000;
 function startCountdown() {
   if (_cd) clearTimeout(_cd); if (_cdTick) clearInterval(_cdTick);
   const c = $('countdown-circle'), t = $('countdown-text');
