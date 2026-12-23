@@ -488,14 +488,23 @@ async function _fetchGoldPriceInner() {
   }
   startCountdown();
 }
-let _cd = null; const FETCH_MS = 10000;
+let _cd = null, _cdTick = null; const FETCH_MS = 10000;
 function startCountdown() {
-  if (_cd) clearTimeout(_cd); const c = $('countdown-circle'), t = $('countdown-text');
-  t.textContent = '●'; c.style.strokeDashoffset = 0;
+  if (_cd) clearTimeout(_cd); if (_cdTick) clearInterval(_cdTick);
+  const c = $('countdown-circle'), t = $('countdown-text');
   const wait = _gT0 ? Math.max(150, FETCH_MS - (Date.now() - _gT0)) : FETCH_MS;
-  _cd = setTimeout(fetchGoldPrice, wait);
+  const end = Date.now() + wait;
+  // عدّ تنازلي ظاهر: 10 ... 1 مع دائرة تتحرك، ثم يجلب السعر
+  const paint = () => {
+    const left = Math.max(0, end - Date.now());
+    t.textContent = left > 0 ? Math.ceil(left / 1000) : '…';
+    c.style.strokeDashoffset = 94.2 * (1 - left / FETCH_MS);
+  };
+  paint();
+  _cdTick = setInterval(paint, 200);
+  _cd = setTimeout(() => { if (_cdTick) { clearInterval(_cdTick); _cdTick = null; } t.textContent = '…'; fetchGoldPrice(); }, wait);
 }
-document.addEventListener('visibilitychange', () => { if (!document.hidden && !_gInFlight) { if (_cd) clearTimeout(_cd); fetchGoldPrice(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && !_gInFlight) { if (_cd) clearTimeout(_cd); if (_cdTick) { clearInterval(_cdTick); _cdTick = null; } fetchGoldPrice(); } });
 function animateNumber(id, target, f) {
   const el = $(id); if (!el) return; const start = parseFloat(el.textContent.replace(/[^0-9.]/g, '')) || 0; let t0 = null;
   (function step(ts) { if (!t0) t0 = ts; const p = Math.min((ts - t0) / 800, 1), e = 1 - Math.pow(1 - p, 3); el.textContent = f(start + (target - start) * e); if (p < 1) requestAnimationFrame(step); })(performance.now());
